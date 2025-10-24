@@ -184,6 +184,11 @@ a {
   transition: 0.5s;
 }
 
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
 a:hover,
 a:active,
 a:focus {
@@ -264,7 +269,7 @@ figure figcaption {
   position: fixed;
   overflow-y: auto;
   z-index: 1001;
-  background: #D9E6F1;
+  background: #1a1a1a;
   -webkit-transition: 0.5s;
   -o-transition: 0.5s;
   transition: 0.5s;
@@ -312,7 +317,7 @@ figure figcaption {
 #colorlib-aside #colorlib-logo a {
   display: block;
   text-align: center;
-  color: #000;
+  color: #fff;
   padding-right: .3em;
 }
 
@@ -360,7 +365,7 @@ figure figcaption {
 }
 
 #colorlib-aside #colorlib-main-menu ul li a {
-  color: rgba(0, 0, 0, 0.916);
+  color: rgba(255, 255, 255, 0.5);
   text-decoration: none;
   position: relative;
   padding: 10px 0;
@@ -393,7 +398,7 @@ figure figcaption {
 
 #colorlib-aside #colorlib-main-menu ul li a:hover {
   text-decoration: none;
-  color: black;
+  color: #fff;
 }
 
 #colorlib-aside #colorlib-main-menu ul li a:hover:after {
